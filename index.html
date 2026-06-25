@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anipet Vet Clinic - Compassionate veterinary care for every paw in Kenya. Professional pet consultation, check-ups, vaccination, grooming & surgery by Dr. Wachira G.K in Nairobi.">
+    <title>Anipet Vet Clinic • Compassionate Veterinary Care in Kenya</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        // Tailwind configuration
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent-green', '#0A5C36');
+        }
+    </script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #0A5C36;
+        }
+
+        .service-card, .feature-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover, .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .btn-primary {
+            background-color: #0A5C36;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #052E1F;
+            transform: translateY(-2px);
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #F8FAF7 0%, #ffffff 100%);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="px-6 py-5 flex items-center justify-between">
+                
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-x-3">
+                    <img src="images/anipetpng.png" alt="Anipet Vet Clinic logo" class="h-20 w-auto md:h-24 object-contain">
+                    <div class="leading-none">
+                        <span class="font-bold text-2xl md:text-3xl tracking-tighter text-[#0A5C36]">Anipet</span>
+                        <span class="block -mt-1.5 text-[10px] md:text-[11px] font-semibold tracking-[2px] text-[#0A5C36]">VET CLINIC</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                    <a href="#services" class="nav-link text-gray-700 hover:text-[#0A5C36]">Services</a>
+                    <a href="#grooming" class="nav-link text-gray-700 hover:text-[#0A5C36]">Grooming</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-[#0A5C36]">About Us</a>
+                    <a href="#why-us" class="nav-link text-gray-700 hover:text-[#0A5C36]">Why Us</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-[#0A5C36]">Contact</a>
+                </div>
+
+                <!-- Right Side Actions -->
+                <div class="flex items-center gap-x-3">
+                    <a href="tel:+254724433344" 
+                       class="hidden sm:flex items-center gap-x-2 px-5 py-2.5 rounded-2xl bg-[#0A5C36] text-white text-sm font-semibold hover:bg-[#052E1F] transition-colors">
+                        <i class="fa-solid fa-phone mr-1.5"></i>
+                        <span>Call Now</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn"
+                            class="md:hidden w-11 h-11 flex items-center justify-center text-[#0A5C36] hover:bg-gray-100 rounded-2xl transition-colors">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t bg-white">
+            <div class="px-6 py-6 flex flex-col gap-y-4 text-base font-medium">
+                <a href="#services" class="mobile-link py-2 text-gray-700">Services</a>
+                <a href="#grooming" class="mobile-link py-2 text-gray-700">Grooming</a>
+                <a href="#about" class="mobile-link py-2 text-gray-700">About Us</a>
+                <a href="#why-us" class="mobile-link py-2 text-gray-700">Why Choose Us</a>
+                <a href="#contact" class="mobile-link py-2 text-gray-700">Contact</a>
+                
+                <div class="pt-4 border-t">
+                    <a href="tel:+254724433344" 
+                       class="flex items-center justify-center gap-x-2 w-full py-3.5 bg-[#0A5C36] text-white rounded-2xl font-semibold">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Call +254 724 433 344</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-bg pt-12 pb-16 md:pt-16 md:pb-20">
+        <div class="max-w-screen-xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-10 items-center">
+                
+                <!-- Hero Content -->
+                <div class="md:col-span-7 max-w-xl">
+                    <div class="inline-flex items-center gap-x-2 bg-emerald-100 text-[#0A5C36] px-4 py-1.5 rounded-3xl text-sm font-semibold mb-6">
+                        <div class="w-2 h-2 bg-[#0A5C36] rounded-full animate-pulse"></div>
+                        NAIROBI, KENYA
+                    </div>
+                    
+                    <h1 class="text-5xl md:text-6xl leading-[1.05] tracking-tighter font-bold text-gray-900 mb-6">
+                        Compassionate care<br> 
+                        <span class="text-[#0A5C36]">for every paw.</span>
+                    </h1>
+                    
+                    <p class="text-xl text-gray-600 mb-8 max-w-lg">
+                        Expert veterinary care in Nairobi. From routine check-ups and vaccinations 
+                        to grooming and advanced surgery — we treat every pet like family.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" 
+                           class="btn-primary inline-flex items-center justify-center gap-x-3 px-8 py-4 rounded-3xl text-white font-semibold text-lg shadow-lg hover:shadow-xl transition-all">
+                            Book an Appointment
+                        </a>
+                        
+                        <a href="tel:+254724433344" 
+                           class="inline-flex items-center justify-center gap-x-3 px-8 py-4 rounded-3xl border-2 border-gray-200 hover:border-gray-300 font-semibold text-lg transition-colors">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Call the Vet</span>
+                        </a>
+                    </div>
+
+                    <div class="flex items-center gap-x-8 mt-10">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full ring-2 ring-white overflow-hidden"><img src="images/vet-with-pets.jpg" class="w-full h-full object-cover"></div>
+                            <div class="w-8 h-8 rounded-full ring-2 ring-white overflow-hidden"><img src="images/vet-holding-pets.jpg" class="w-full h-full object-cover"></div>
+                            <div class="w-8 h-8 rounded-full ring-2 ring-white overflow-hidden"><img src="images/vet-with-dog.jpg" class="w-full h-full object-cover"></div>
+                        </div>
+                        <div class="text-sm">
+                            <span class="font-semibold text-gray-900">Trusted by 2,800+</span><br>
+                            <span class="text-gray-500">happy pet families in Kenya</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="md:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3.1]">
+                        <img src="images/vet-with-pets.jpg" 
+                             alt="Professional veterinary care at Anipet Vet Clinic"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="max-w-screen-xl mx-auto px-6 py-16 md:py-20">
+        <div class="text-center mb-12">
+            <span class="inline-block px-4 py-1.5 text-sm font-semibold tracking-wider bg-emerald-100 text-[#0A5C36] rounded-3xl mb-3">WHAT WE OFFER</span>
+            <h2 class="text-4xl md:text-5xl tracking-tighter font-bold text-gray-900">Expert Veterinary Services</h2>
+            <p class="mt-4 text-lg text-gray-600 max-w-md mx-auto">Comprehensive care tailored to keep your pets healthy and happy</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="service-card group bg-white border border-gray-100 rounded-3xl p-8 hover:border-emerald-200">
+                <div class="w-14 h-14 flex items-center justify-center bg-emerald-100 text-[#0A5C36] rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-stethoscope text-3xl"></i>
+                </div>
+                <h3 class="font-semibold text-2xl tracking-tight mb-3">General Pet Consultation</h3>
+                <p class="text-gray-600 leading-relaxed">Comprehensive health assessments and personalized care plans for dogs, cats, rabbits, birds and other pets.</p>
+            </div>
+
+            <div class="service-card group bg-white border border-gray-100 rounded-3xl p-8 hover:border-emerald-200">
+                <div class="w-14 h-14 flex items-center justify-center bg-emerald-100 text-[#0A5C36] rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-heart-pulse text-3xl"></i>
+                </div>
+                <h3 class="font-semibold text-2xl tracking-tight mb-3">Routine Health Check-ups</h3>
+                <p class="text-gray-600 leading-relaxed">Regular wellness exams to monitor your pet’s health, catch issues early and provide preventive care.</p>
+            </div>
+
+            <div class="service-card group bg-white border border-gray-100 rounded-3xl p-8 hover:border-emerald-200">
+                <div class="w-14 h-14 flex items-center justify-center bg-emerald-100 text-[#0A5C36] rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-syringe text-3xl"></i>
+                </div>
+                <h3 class="font-semibold text-2xl tracking-tight mb-3">Vaccination &amp; Deworming</h3>
+                <p class="text-gray-600 leading-relaxed">Essential vaccinations and deworming programs to protect your pets from diseases common in Kenya.</p>
+            </div>
+
+            <div class="service-card group bg-white border border-gray-100 rounded-3xl p-8 hover:border-emerald-200">
+                <div class="w-14 h-14 flex items-center justify-center bg-emerald-100 text-[#0A5C36] rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-user-md text-3xl"></i>
+                </div>
+                <h3 class="font-semibold text-2xl tracking-tight mb-3">Treatment &amp; Surgeries</h3>
+                <p class="text-gray-600 leading-relaxed">Advanced medical treatments and surgical procedures performed with precision and modern equipment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GROOMING SECTION -->
+    <section id="grooming" class="bg-[#F8FAF7] py-16 md:py-20">
+        <div class="max-w-screen-xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-x-12 items-center">
+                <div class="md:col-span-7">
+                    <div class="max-w-lg">
+                        <span class="px-4 py-1.5 text-sm font-semibold bg-white text-[#0A5C36] rounded-3xl shadow-sm">SELF-CARE FOR PETS</span>
+                        
+                        <h2 class="mt-6 text-4xl md:text-5xl tracking-tighter font-bold text-gray-900 leading-none">Professional<br>Pet Grooming</h2>
+                        
+                        <p class="mt-6 text-lg text-gray-600">
+                            We offer gentle grooming services to keep your pets clean, healthy and comfortable. 
+                            Our experienced team ensures every session is stress-free and positive.
+                        </p>
+                        
+                        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-600"></i> <span>Bathing &amp; Drying</span></div>
+                            <div class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-600"></i> <span>Breed-specific styling</span></div>
+                            <div class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-600"></i> <span>Nail trimming &amp; ear cleaning</span></div>
+                            <div class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-600"></i> <span>Flea &amp; tick support</span></div>
+                        </div>
+                        
+                        <a href="#contact" class="mt-8 inline-flex items-center gap-x-3 px-8 py-4 bg-white border border-gray-200 hover:border-gray-300 rounded-3xl font-semibold transition-colors">
+                            Ask About Grooming <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-5 mt-10 md:mt-0">
+                    <div class="rounded-3xl overflow-hidden shadow-xl aspect-video md:aspect-auto md:h-[380px]">
+                        <img src="images/vet-holding-pets.jpg" alt="Professional pet grooming at Anipet Vet Clinic" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="max-w-screen-xl mx-auto px-6 py-16 md:py-24">
+        <div class="grid md:grid-cols-12 gap-x-12 items-center">
+            <div class="md:col-span-5">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
+                    <img src="images/gikandiwithcat.jpg" alt="Dr. Wachira G.K - Veterinary Surgeon" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-8">
+                        <div>
+                            <p class="text-white font-semibold text-xl">Dr. Wachira G.K</p>
+                            <p class="text-emerald-300 text-sm">Veterinary Surgeon • Founder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-7 mt-10 md:mt-0">
+                <span class="text-sm font-semibold tracking-wider text-[#0A5C36]">OUR STORY</span>
+                <h2 class="mt-3 text-4xl md:text-5xl tracking-tighter font-bold text-gray-900">Meet Dr. Wachira G.K</h2>
+                
+                <div class="mt-6 text-gray-600 text-[15.5px] leading-relaxed space-y-4 max-w-prose">
+                    <p>Anipet Vet Clinic was founded with a clear mission — to deliver compassionate, high-quality veterinary care to every pet in Kenya.</p>
+                    <p>Led by <strong>Dr. Wachira G.K</strong>, a dedicated and experienced Veterinary Surgeon, we combine modern medical expertise with genuine love for animals.</p>
+                </div>
+                
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <div class="px-5 py-3 bg-emerald-50 rounded-2xl text-sm font-medium flex items-center gap-x-2">
+                        <i class="fa-solid fa-paw text-[#0A5C36]"></i> <span>Dogs, Cats, Rabbits &amp; Birds</span>
+                    </div>
+                    <div class="px-5 py-3 bg-emerald-50 rounded-2xl text-sm font-medium flex items-center gap-x-2">
+                        <i class="fa-solid fa-heart text-[#0A5C36]"></i> <span>Compassion First</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why-us" class="bg-white border-t border-b py-16 md:py-20">
+        <div class="max-w-screen-xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-sm font-semibold tracking-wider text-[#0A5C36]">THE ANIPET DIFFERENCE</span>
+                <h2 class="mt-3 text-4xl md:text-5xl tracking-tighter font-bold">Why Pet Owners Choose Us</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="feature-card bg-white p-8 rounded-3xl border border-gray-100">
+                    <div class="text-[#0A5C36] text-4xl mb-5"><i class="fa-solid fa-heart"></i></div>
+                    <h4 class="font-semibold text-xl mb-3">Compassionate Care</h4>
+                    <p class="text-gray-600">Every pet is treated like family. We take time to understand your pet’s unique needs.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-3xl border border-gray-100">
+                    <div class="text-[#0A5C36] text-4xl mb-5"><i class="fa-solid fa-user-md"></i></div>
+                    <h4 class="font-semibold text-xl mb-3">Professional Expertise</h4>
+                    <p class="text-gray-600">Led by licensed Veterinary Surgeon Dr. Wachira G.K with years of hands-on experience.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-3xl border border-gray-100">
+                    <div class="text-[#0A5C36] text-4xl mb-5"><i class="fa-solid fa-hospital"></i></div>
+                    <h4 class="font-semibold text-xl mb-3">Modern Facility</h4>
+                    <p class="text-gray-600">Evidence-based treatments and up-to-date equipment in a clean, welcoming environment.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-3xl border border-gray-100">
+                    <div class="text-[#0A5C36] text-4xl mb-5"><i class="fa-solid fa-map-marker-alt"></i></div>
+                    <h4 class="font-semibold text-xl mb-3">Local &amp; Trusted</h4>
+                    <p class="text-gray-600">Proudly serving Nairobi and pet owners across Kenya with personalized attention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="max-w-screen-xl mx-auto px-6 py-16 md:py-24">
+        <div class="grid lg:grid-cols-12 gap-x-16">
+            
+            <!-- Contact Info -->
+            <div class="lg:col-span-5">
+                <span class="text-sm font-semibold tracking-wider text-[#0A5C36]">GET IN TOUCH</span>
+                <h2 class="mt-3 text-4xl md:text-5xl tracking-tighter font-bold">Book Your Pet’s Appointment</h2>
+                <p class="mt-4 text-lg text-gray-600">We’re here to help. Reach out today for consultations, grooming or any pet health concerns.</p>
+                
+                <div class="mt-10 space-y-8">
+                    <div class="flex items-center gap-x-4">
+                        <div class="w-12 h-12 flex-shrink-0 bg-emerald-100 text-[#0A5C36] rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-phone text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Call Us</p>
+                            <a href="tel:+254724433344" class="block text-lg font-medium hover:text-[#0A5C36]">+254 724 433 344</a>
+                            <a href="tel:+254143431005" class="block text-lg font-medium hover:text-[#0A5C36]">+254 143 431 005</a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-x-4">
+                        <div class="w-12 h-12 flex-shrink-0 bg-emerald-100 text-[#0A5C36] rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-envelope text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Email Us</p>
+                            <a href="mailto:anipetvetclinic@gmail.com" class="text-lg font-medium hover:text-[#0A5C36]">anipetvetclinic@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-x-4">
+                        <div class="w-12 h-12 flex-shrink-0 bg-emerald-100 text-[#0A5C36] rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-map-marker-alt text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="font-semibold">Location</p>
+                            <p class="text-lg font-medium">Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="lg:col-span-7 mt-12 lg:mt-0">
+                <div class="bg-white border border-gray-100 shadow-xl rounded-3xl p-8 md:p-10">
+                    <form id="contact-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6">
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Full Name</label>
+                                <input type="text" id="name" required class="w-full px-5 py-3.5 border border-gray-200 focus:border-[#0A5C36] rounded-2xl outline-none transition-colors">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Phone Number</label>
+                                <input type="tel" id="phone" required placeholder="+254 7XX XXX XXX" class="w-full px-5 py-3.5 border border-gray-200 focus:border-[#0A5C36] rounded-2xl outline-none transition-colors">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Pet Type</label>
+                                <select id="pet-type" required class="w-full px-5 py-3.5 border border-gray-200 focus:border-[#0A5C36] rounded-2xl outline-none transition-colors bg-white">
+                                    <option value="">Select pet type</option>
+                                    <option value="Dog">Dog</option>
+                                    <option value="Cat">Cat</option>
+                                    <option value="Rabbit">Rabbit</option>
+                                    <option value="Bird">Bird</option>
+                                    <option value="Other">Other / Multiple</option>
+                                </select>
+                            </div>
+                            
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Message / Reason for Visit</label>
+                                <textarea id="message" rows="4" required placeholder="Tell us about your pet's symptoms or grooming request..." class="w-full px-5 py-3.5 border border-gray-200 focus:border-[#0A5C36] rounded-3xl outline-none transition-colors resize-y"></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="mt-8 w-full md:w-auto px-10 py-4 bg-[#0A5C36] hover:bg-[#052E1F] transition-colors text-white font-semibold text-lg rounded-3xl flex items-center justify-center gap-x-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Send via WhatsApp</span>
+                        </button>
+                        
+                        <p class="text-center text-xs text-gray-500 mt-3">
+                            This will open WhatsApp with your details pre-filled
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#052E1F] text-white/90">
+        <div class="max-w-screen-xl mx-auto px-6 pt-14 pb-10">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-y-8">
+                <div>
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <img src="images/anipetpng.png" alt="Anipet Vet Clinic logo" class="h-14 w-auto md:h-16 object-contain">
+                        <div class="leading-none">
+                            <span class="font-bold text-2xl text-white tracking-tighter">Anipet</span>
+                            <span class="block -mt-1 text-[10px] font-semibold tracking-[2px] text-white/80">VET CLINIC</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-white/60">Compassion. Care. For Every Paw.</p>
+                </div>
+                
+                <div class="text-sm flex flex-col md:flex-row gap-x-8 gap-y-2">
+                    <a href="tel:+254724433344" class="hover:text-white transition-colors">+254 724 433 344</a>
+                    <a href="mailto:anipetvetclinic@gmail.com" class="hover:text-white transition-colors">anipetvetclinic@gmail.com</a>
+                    <span>Nairobi, Kenya</span>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-white/50 gap-y-3">
+                <div>© 2026 Anipet Vet Clinic. All rights reserved.</div>
+                <div>Professional veterinary care you can trust.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind + JS initialization
+        function init() {
+            // Mobile menu
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    const icon = mobileBtn.querySelector('i');
+                    icon.classList.toggle('fa-bars');
+                    icon.classList.toggle('fa-times');
+                });
+                
+                document.querySelectorAll('.mobile-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                        const icon = mobileBtn.querySelector('i');
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    });
+                });
+            }
+
+            // Contact form → WhatsApp with prefilled message
+            const form = document.getElementById('contact-form');
+            
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+
+                    // Get form values
+                    const name = document.getElementById('name').value.trim() || 'Not provided';
+                    const phone = document.getElementById('phone').value.trim() || 'Not provided';
+                    const petType = document.getElementById('pet-type').value || 'Not specified';
+                    const message = document.getElementById('message').value.trim() || 'No additional message';
+
+                    // Build professional WhatsApp message
+                    const whatsappMessage = 
+                        `Hello Anipet Vet Clinic,%0A%0A` +
+                        `My name is: ${encodeURIComponent(name)}%0A` +
+                        `Phone: ${encodeURIComponent(phone)}%0A` +
+                        `Pet Type: ${encodeURIComponent(petType)}%0A%0A` +
+                        `Message:%0A${encodeURIComponent(message)}%0A%0A` +
+                        `Thank you!`;
+
+                    // WhatsApp number: +254 724 433 344
+                    const whatsappURL = `https://wa.me/254724433344?text=${whatsappMessage}`;
+
+                    // Open WhatsApp in new tab/window
+                    window.open(whatsappURL, '_blank');
+                });
+            }
+
+            // Smooth scroll
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        const offsetPosition = target.getBoundingClientRect().top + window.scrollY - 80;
+                        window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // Dark Mode Toggle
+            const darkToggle = document.getElementById('dark-mode-toggle');
+            if (darkToggle) {
+                darkToggle.addEventListener('click', () => {
+                    const html = document.documentElement;
+                    if (html.classList.contains('dark')) {
+                        html.classList.remove('dark');
+                        localStorage.setItem('theme', 'light');
+                    } else {
+                        html.classList.add('dark');
+                        localStorage.setItem('theme', 'dark');
+                    }
+                });
+            }
+            
+            console.log('%c[Anipet] Tailwind version ready with dark mode', 'color:#0A5C36');
+        }
+        
+        // Optional: You can still reset the form manually if needed
+        function resetContactForm() {
+            const form = document.getElementById('contact-form');
+            if (form) form.reset();
+        }
+
+        // Initialize everything when page loads
+        window.onload = function() {
+            // Mobile Menu
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    const icon = mobileBtn.querySelector('i');
+                    icon.classList.toggle('fa-bars');
+                    icon.classList.toggle('fa-times');
+                });
+                
+                document.querySelectorAll('.mobile-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                        const icon = mobileBtn.querySelector('i');
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    });
+                });
+            }
+
+            // WhatsApp Form Handler
+            const form = document.getElementById('contact-form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value.trim() || 'Not provided';
+                    const phone = document.getElementById('phone').value.trim() || 'Not provided';
+                    const petType = document.getElementById('pet-type').value || 'Not specified';
+                    const message = document.getElementById('message').value.trim() || 'No additional message';
+
+                    const whatsappMessage = 
+                        `Hello Anipet Vet Clinic,%0A%0A` +
+                        `My name is: ${encodeURIComponent(name)}%0A` +
+                        `Phone: ${encodeURIComponent(phone)}%0A` +
+                        `Pet Type: ${encodeURIComponent(petType)}%0A%0A` +
+                        `Message:%0A${encodeURIComponent(message)}%0A%0A` +
+                        `Thank you!`;
+
+                    const whatsappURL = `https://wa.me/254724433344?text=${whatsappMessage}`;
+                    window.open(whatsappURL, '_blank');
+                });
+            }
+
+            // Smooth Scroll
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        const offsetPosition = target.getBoundingClientRect().top + window.scrollY - 80;
+                        window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                    }
+                });
+            });
+
+            console.log('%c[Anipet] Website initialized successfully', 'color:#0A5C36');
+        };
+    </script>
+</body>
+</html>
